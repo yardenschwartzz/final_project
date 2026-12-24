@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Benevolent Person', 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Bearing Patiently with Misfortunes and Seeking to Attain Cherished Aims Honorably', 'actors': [{'symbol': 'A', 'name': 'Aaron'}, {'symbol': 'B', 'name': 'Phoebe'}, {'symbol': 'A-5', 'name': 'Henry'}], 'main conflict': 'A’s cherished ideal is the sea, and far-flung adventures * A cannot realize aer cherished ideal because ae is compelled to work at a desk job in order to support aerself and aer dependents **', 'plot': "{'nodes': ['934', '935', '936', '937', '938', '939', '940', '941', '942', '943a', '943b', '944', '945', '946', '947', '948'], 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Bearing Patiently with Misfortunes and Seeking to Attain Cherished Aims Honorably'}\n\nAaron’s cherished ideal is the sea, and far-flung adventures  Aaron cannot realize his cherished ideal because he is compelled to work at a desk job in order to support himself and his dependents  [936]\n\nAaron, in order to carry out an obligation, gives up his chosen profession and enters another line of work [1006b]\n\nAaron’s profession is a hazardous one—aviator, automobile racing driver, steeple jack. “human fly”—and Phoebe considers this fact an obstacle to his marriage [334a]\n\nAaron, unable to realize a cherished ambition because of family obligations, comes as near realizing the ambition as he can  Aaron seeks theoretical adventure, “armchair” adventure—the thrill of high emprise caught second-hand from travel books  [991]\n\nAaron has a dream so vivid that he seems a part of his waking experience  Aaron has a dream which he conceives to be an actual experience  [1433b]\n\nAaron, passenger on a vessel on the high seas, is made a prisoner when the vessel is captured by mutineers, Henry, Henry, Henry  Aaron, captured by mutineers, Henry, Henry, Henry, is placed in a small boat and cast adrift on the high seas  [719b]\n\nAaron, adrift at sea in a small boat and near death from exposure, lands on an unknown coast [878b]\n\nAaron, a white man cast away among bloodthirsty savages, has his life spared because he is a ventriloquist and supposed to be a god [650]\n\nAaron, because he is a ventriloquist (a conjuror or a magician?) saves his life among savages; then he loses his voice [714]\n\nAaron, threatened with death by savages, is offered his life by Phoebe, the ruler of the tribe, if he will marry his [197]\n\nAaron becomes so wealthy and powerful that, in the overweening pride of his mistaken ideals he voices the query: “Is there any god greater than I?” [957a]\n\nMeets any fate, good or evil.", 'c clause': 'Meets any fate, good or evil.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

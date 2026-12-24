@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Resentful Person', 'group': 'Enterprise', 'subgroup': 'Craftiness', 'description': 'Devising a Clever and Plausible Delusion in Order to Forward Certain Ambitious Plans', 'actors': [{'symbol': 'A', 'name': 'Robert'}, {'symbol': 'B', 'name': 'Lauren'}, {'symbol': 'A-8', 'name': 'Michael'}, {'symbol': 'X', 'name': 'X'}, {'symbol': 'F-A', 'name': 'Ronan'}], 'main conflict': ' A, counseled by artful B, makes use of important papers belonging to A-8 A solves a mystery involving aer happiness * A solves an important mystery when falling plaster reveals the place where some old love letters are concealed **', 'plot': "{'nodes': ['1277a', '1277b', '1278a', '1278b', '1278c', '1278d', '1278e', '1279a', '1279b'], 'group': 'Enterprise', 'subgroup': 'Craftiness', 'description': 'Devising a Clever and Plausible Delusion in Order to Forward Certain Ambitious Plans'}\n\nRobert, counseled by artful Lauren, makes use of important papers belonging to Michael Robert solves a mystery involving his happiness  Robert solves an important mystery when falling plaster reveals the place where some old love letters are concealed  [1278a]\n\nLauren, sweetheart of Robert, persuades Robert to seek wealth by transgression [126]\n\nRobert suffers imprisonment for a crime he did not commit  Robert, finishing a term of imprisonment for a crime he did not commit, finds that his character as an ex-convict seriously hampers his in his honest enterprises  [695b]\n\nRobert, in love with Lauren, is promised his hand in marriage if he will: demonstrate his ability by securing a position at a salary which the parents of Lauren think necessary for his comfort and happiness Robert has a character weakness that prevents his from achieving success in enterprise  Robert has a dream, or an unusual experience, psychic or otherwise, which enables his to conquer a serious character weakness and become successful in his undertakings Lauren, in order to help backward and unenterprising Robert achieve success, gives his a mysterious little object, X, which, he solemnly assures his, will make his successful in all his undertakings [110-2]\n\nRobert seeks wealth, his by right, which has been concealed  Robert seeks wealth which his father, Ronan, has left his, but concealed in a place whose location has been lost  [1399]\n\nAchieves success and happiness in a hard undertaking.", 'c clause': 'Achieves success and happiness in a hard undertaking.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

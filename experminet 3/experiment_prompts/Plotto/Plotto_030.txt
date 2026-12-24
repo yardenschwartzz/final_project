@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Person of Ideals', 'group': 'Enterprise', 'subgroup': 'Obligation', 'description': 'Finding an Obligation at Variance with Ambition, Inclination or Necessity', 'actors': [{'symbol': 'B', 'name': 'Talia'}, {'symbol': 'A-5', 'name': 'Henry'}, {'symbol': 'A', 'name': 'Michael'}, {'symbol': 'A-7', 'name': 'Dylan'}], 'main conflict': 'B, ordered by thieves, A-5, A-5, A-5, to open a safe belonging to A, refuses in spite of threats against aer life', 'plot': "{'nodes': ['1000', '1001a', '1001b', '1002', '1003', '1004', '1005', '1006a', '1006b', '1007', '1008', '1009a', '1009b', '1010'], 'group': 'Enterprise', 'subgroup': 'Obligation', 'description': 'Finding an Obligation at Variance with Ambition, Inclination or Necessity'}\n\nTalia, ordered by thieves, Henry, Henry, Henry, to open a safe belonging to Michael, refuses in spite of threats against her life [1010]\n\nMichael’s secretary, Talia, is a criminal, “planted” in Michael’s home by Henry, a crook  Talia, a criminal, confederate of Henry, a crook, falls in love with her employer, Michael  [152b]\n\nMichael is a grafter who forces Talia to help her in her grafting enterprises  Michael compels Talia to wander about the streets in rags, forlorn and weeping, with the idea of securing money from guileless strangers  [1220b]\n\nTalia, seeking to protect herself from Henry, shoots and kills her [1309a]\n\nTalia, held on a murder charge, wins freedom by an unusual plea 9f her attorney, Dylan  Talia, held on a murder charge, is released from custody when her lawyer, Dylan, proves that Talia, “drunk with sleep,” had believed her victim, Michael, was trying to kill her  [887a]\n\nMeets any fate, good or evil.", 'c clause': 'Meets any fate, good or evil.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

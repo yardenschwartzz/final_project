@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Person Influenced by an Obligation', 'group': 'Enterprise', 'subgroup': 'Misfortune', 'description': 'Rebelling against a Power that Controls Personal Abilities and Holds them in Subjection', 'actors': [{'symbol': 'B', 'name': 'Molly'}, {'symbol': 'F-B', 'name': 'Vincent'}, {'symbol': 'A', 'name': 'Edward'}], 'main conflict': 'B is intellectual and of an artistic temperament * B rebels against the authority of aer father, F-B, who compels aer to do all sorts of rough farm work **', 'plot': "{'nodes': ['674', '675', '676', '677', '678', '679'], 'group': 'Enterprise', 'subgroup': 'Misfortune', 'description': 'Rebelling against a Power that Controls Personal Abilities and Holds them in Subjection'}\n\nMolly is intellectual and of an artistic temperament  Molly rebels against the authority of her father, Vincent, who compels her to do all sorts of rough farm work  [676]\n\nMolly cannot marry Edward, the man she loves, because of her promise to live with her widowed father, Vincent, and make a home for her [285]\n\nMolly makes a great personal sacrifise in order to carry out a filial obligation to live with her father. Vincent, and make a home for her [992]\n\nMolly’s father, Vincent, is compelling Molly to take a step which she believes will be fatal to her happiness  Molly, compelled by her father, Vincent, to take a step which she believes will be fatal to her happiness, escapes the catastrophe by a stratagem  [871]\n\nMolly, in order to forward a certain enterprise, assumes a fictitious name and secures the position of private secretary to Edward [1244b]\n\nMakes the supreme sacrifice in carrying out an undertaking.", 'c clause': 'Makes the supreme sacrifice in carrying out an undertaking.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

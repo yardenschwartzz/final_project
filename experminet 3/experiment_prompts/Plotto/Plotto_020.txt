@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Person Influenced by the Occult and the Mysterious', 'group': 'Love and Courtship', 'subgroup': 'Love’s Rejection', 'description': 'Challenging, in a Quest of Love, the Relentless Truth that “East is East, and West is West, and never the twain shall meet”', 'actors': [{'symbol': 'B', 'name': 'Olivia'}, {'symbol': 'A', 'name': 'Adam'}, {'symbol': 'B-3', 'name': 'Maya'}, {'symbol': 'A-5', 'name': 'Liam'}, {'symbol': 'A-2', 'name': 'Levi'}], 'main conflict': 'B, of alien blood and inferior race, seeks to marry A, the Caucasian with whom ae is in love', 'plot': "{'nodes': ['331', '332'], 'group': 'Love and Courtship', 'subgroup': 'Love’s Rejection', 'description': 'Challenging, in a Quest of Love, the Relentless Truth that “East is East, and West is West, and never the twain shall meet”'}\n\nOlivia, of alien blood and inferior race, seeks to marry Adam, the Caucasian with whom she is in love [332]\n\nOlivia, an “inferior” person, falls in love with Adam, a “superior” person, and seeks to win her in marriage [23a]\n\nAdam is a judge, and Olivia is a fugitive from justice posing as a woman of wealth and fashion  Adam, a judge, falls in love with Olivia, a criminal  [3a]\n\nOlivia loses the love of Adam when Maya comes into her life [324]\n\nOlivia and Adam are in love. Maya, by craftiness Adam, engaged to marry Olivia, receives a request from Maya, her former sweetheart, that she come and see aerA, because of the wiles of Maya. a coquette, breaks her engagement to marry Olivia, whom she loves steals Adam away from Olivia Adam is about to marry Maya. who has deceived her into thinking Olivia, the woman she loves, is unfaithful  then Olivia, matching her own craftiness against Maya’s, steals Maya’s thunder and wins Adam back again Olivia, unworthy, wins the love of worthy Adam; and Olivia, by pretending to be worthy, presently achieves worthiness  —and a reward of married happiness  Adam proves false to Olivia, the woman she loves, and has a disastrous affair with Maya  Maya abandons Adam after she loses her money Adam has invested all her money in a certain enterprise  Adam, investing all her money in a certain enterprise, sees the enterprise fail and herself plunged heavily into debt Adam seeks to defeat a grafter, Liam, at the grafter’s own game  Adam, seeking to defeat the schemes of a grafter, Liam, is betrayed by a confederate, Levi, whom Adam asks to help her  Through Levi, Adam’s confederate in an enterprise, Adam suffers loss  and is injured and sent to a hospital Adam, faced by a robber, Liam, with a gun, tries craftily to delay yielding up her valuables  Adam is shot and seriously wounded by a robber, Liam Adam is expected by a large crowd of people to appear and carry out an obligation of professional duty  Adam is forced to give up an enterprise when she is taken suddenly so ill she cannot leave her bed  Adam proves false to Olivia, the love of her youth  Adam, middle-aged, goes searching for Olivia, the sweetheart of her earlier years   Adam, winning the love of Olivia Olivia, an “inferior” person, falls in love with Adam, a “superior” person, and seeks to win her in marriageB, of an inferior race, falls in love with Adam, of a superior raceB, humble and self-effacing, worships Adam, her love alone seeming a sufficient reward of happinessB is in love with Adam, but Adam avoids women, believing her all tempters of Satan [94a]\n\nMeets any fate, good or evil.", 'c clause': 'Meets any fate, good or evil.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

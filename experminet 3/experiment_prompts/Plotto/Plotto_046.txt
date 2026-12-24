@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Person in Love', 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Undergoing an Experience that Results in a Remarkable Character Change', 'actors': [{'symbol': 'A', 'name': 'Simon'}, {'symbol': 'A-2', 'name': 'Louis'}, {'symbol': 'B', 'name': 'Rose'}], 'main conflict': 'A discards low ideals for high ideals * A, discarding low ideals for high ideals, struggles in vain to realize aer high ideals; but, although baffled in realizing aer cherished ambition, ae effects a beneficial change in aer character **', 'plot': "{'nodes': ['963', '964a', '964b'], 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Undergoing an Experience that Results in a Remarkable Character Change'}\n\nSimon discards low ideals for high ideals  Simon, discarding low ideals for high ideals, struggles in vain to realize his high ideals; but, although baffled in realizing his cherished ambition, he effects a beneficial change in his character  [963]\n\nSimon, wealthy and influential, loses his clothes, personal belongings and all other means of identification Simon, a man of high standing in his community, fears that through unusual conditions his character will be discredited  Simon seeks to safeguard his reputation, which is threatened by unusual conditions  [715a]\n\nSimon is a “man of the world,” relentlessly looking out for “Number One” and having little regard for others  Simon grievously wrongs his friend, Louis, and is taught a beneficial lesson when Louis freely forgives his  [925]\n\nRose, about to commit suicide, is restrained by a stranger, Simon. Simon is informed by Rose that life is too bitter, since there is no name for his unborn son  Simon, a stranger, offers to marry Rose and so save his from a crowning disgrace  [188b]\n\nRose, happily married to Simon, commits an indiscretion [411a]\n\nRescues integrity from a serious entanglement.", 'c clause': 'Rescues integrity from a serious entanglement.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

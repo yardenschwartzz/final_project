@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'An Erring Person', 'group': 'Enterprise', 'subgroup': 'Revelation', 'description': 'Confronting a Situation in Which Courage and Devotion Alone Can Save the Fortunes of One Beloved', 'actors': [{'symbol': 'B', 'name': 'Yael'}, {'symbol': 'B-2', 'name': 'Leila'}, {'symbol': 'A', 'name': 'Tomer'}, {'symbol': 'A-7', 'name': 'Samuel'}, {'symbol': 'B-3', 'name': 'Catherine'}], 'main conflict': 'B’s friend, B-2, makes an important revelation regarding A which causes B to correct a serious error', 'plot': "{'nodes': ['1462'], 'group': 'Enterprise', 'subgroup': 'Revelation', 'description': 'Confronting a Situation in Which Courage and Devotion Alone Can Save the Fortunes of One Beloved'}\n\nYael’s friend, Leila, makes an important revelation regarding Tomer which causes Yael to correct a serious error [1462]\n\nYael, in love with Tomer, treats Tomer harshly in an attempt to arouse her anger and spur her into proving her abilities [85a]\n\nYael promises to meet Tomer, her lover, at her home and introduce her to her parents. Tomer, arriving in advance of Yael, is mistaken for Samuel, a man who is expected to call and apply for the position of butler [178]\n\nYael thinks her wife, Tomer, has committed a moral transgression Tomer, estranged from her wife, Yael, whom she dearly loves, seeks a reconciliation [506a]\n\nYael, through false suspicion, is estranged from her wife, Tomer  Yael becomes reconciled with her wife, Tomer, when a suspicion is proved to be false  [506b]\n\nYael, who loves Tomer and is beloved by her, loses her to Catherine through the wily strategy of Catherine [340]\n\nAchieves a complete and permanent character transformation", 'c clause': 'Achieves a complete and permanent character transformation'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

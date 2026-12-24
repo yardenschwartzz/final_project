@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Person Influenced by the Occult and the Mysterious', 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Seeking to Conceal Identity Because of a Lofty Idealism', 'actors': [{'symbol': 'B', 'name': 'Noa'}, {'symbol': 'A', 'name': 'Dean'}, {'symbol': 'B-3', 'name': 'Lucy'}, {'symbol': 'A-3', 'name': 'Leo'}], 'main conflict': 'B realizes that aer happiness and aer duty lie in rehabilitating aer character; in establishing, under an assumed name, an exemplary character and thus to make amends for a grievous wrong committed under aer real name', 'plot': "{'nodes': ['917', '918a', '918b', '919a', '919b', '919c', '920', '921'], 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Seeking to Conceal Identity Because of a Lofty Idealism'}\n\nNoa realizes that her happiness and her duty lie in rehabilitating her character; in establishing, under an assumed name, an exemplary character and thus to make amends for a grievous wrong committed under her real name [921]\n\nNoa, unmarried, falls in love with Dean, married  Noa, unmarried, falling in love with Dean, wife of Lucy, is overcome with remorse. Noa flees from Dean and from the world to a solitary spot where she seeks to do penance and obtain a spiritual victory over her evil nature [279]\n\nDean lives unhappily with her wife, Lucy  Dean’s marital discontent prompts her to reckless and questionable adventures  [420]\n\nNoa is leading an exemplary life and trying honestly to live down an unfortunate past  Noa, a reformed transgressor, going about doing good, has her transgression revealed by Leo, who knew her in the old days  [665]\n\nNoa commits a secret transgression  Noa, committing a secret transgression, has her secret discovered by Leo  Noa’s secret transgression is discovered by Leo, who seeks to use her knowledge for purposes of blackmail  [669]\n\nReverses certain opinions when their fallacy is revealed.", 'c clause': 'Reverses certain opinions when their fallacy is revealed.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  

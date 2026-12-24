@@ -1,0 +1,36 @@
+ 
+                  Role: you are story writing expert
+                  The Plot:
+                  {'a clause': 'A Married Person', 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Embarking Upon an Enterprise of Insurrection in the Hope of Ameliorating Certain Evil Conditions', 'actors': [{'symbol': 'A', 'name': 'Elijah'}, {'symbol': 'A-5', 'name': 'Henry'}], 'main conflict': 'A’s half-knowledge of the world constitutes aer handicap * A believes ae can be happier and more successful as a lawyer than as a doctor, as a general than as a private, as aer own “boss” than by working for somebody else ** A feels that ae can do more good outside the priesthood than as a priest ***', 'plot': "{'nodes': ['949a', '949b', '950', '951', '952', '953', '954', '955'], 'group': 'Enterprise', 'subgroup': 'Idealism', 'description': 'Embarking Upon an Enterprise of Insurrection in the Hope of Ameliorating Certain Evil Conditions'}\n\nElijah’s half-knowledge of the world constitutes his handicap  Elijah believes he can be happier and more successful as a lawyer than as a doctor, as a general than as a private, as his own “boss” than by working for somebody else  Elijah feels that he can do more good outside the priesthood than as a priest  [950]\n\nElijah lives in a strange lost community which is ruled by an idol of Fear  Elijah seeks escape from a community ruled by Fear, but finds he difficult to develop sufficient courage to accomplish his purpose  [1082b]\n\nElijah is told by a clairvoyant that he has inherited the trait of cowardice  Elijah’s belief in the statement that he has inherited the trait of cowardice, makes a coward of his  [1061]\n\nElijah is a subordinate, and considered mentally inferior  Elijah, a subordinate, attacks a problem that defies solution by his superiors, and solves he, thereby winning just recognition and preferment  [1098]\n\nElijah, by mind-reading, secures a confession from a transgressor, Henry [1413a]\n\nReverses certain opinions when their fallacy is revealed.", 'c clause': 'Reverses certain opinions when their fallacy is revealed.'}
+
+                  You are tasked with crafting an immersive and well-rounded story based on the provided plot 
+                  framework. This story should be in modern English, engaging, vivid, and address key aspects of storytelling effectively. Follow these instructions closely to ensure a superior narrative.
+                                      Story Requirements
+                                      1. Character Development
+                                      Clearly identify the protagonist and provide a compelling backstory that motivates their actions.
+                                      Define the protagonist's goal or "want," ensuring they take an active role in achieving it.
+                                      Include weaknesses, fears, or vulnerabilities that humanize the protagonist and make them relatable.
+                                      Show a clear arc of change for the protagonist, where they grow, learn a lesson, or address their weaknesses by the end.
+                                      Ensure supporting characters are distinct, colorful, and contribute meaningfully to the protagonist’s journey. Avoid stereotypes or unnecessary characters.
+                                      Develop characters physically, mentally, and socially to create a multidimensional cast.
+                                      2. Conflict
+                                      Define a main conflict that is challenging and relatable, ensuring it sustains tension throughout the story.
+                                      Relate the conflict to the human condition so it resonates with a broad audience.
+                                      Incorporate external events and internal emotional struggles for both the protagonist and supporting characters.
+                                      Introduce subplots with their own conflicts, which intertwine meaningfully with the main plot.
+                                      Escalate the conflict effectively toward the climax, and ensure it is fully resolved by the end.
+                                      3. Logic
+                                      Avoid plot holes or inconsistencies. Ensure every detail aligns with established facts in the story.
+                                      Clarify any potential ambiguities or unanswered questions to avoid reader confusion.
+                                      Ensure all major elements are consistent with the internal logic of the story.
+                                      4. Craft
+                                      Use modern, vivid English with sophisticated word choice to create vivid imagery.
+                                      Include rich descriptions of settings, characters, and actions to immerse readers in the story.
+                                      Ensure the writing is clear, concise, and grammatically correct.
+                                      5. Formatting Requirements
+                                      Write the story in clear, distinct paragraphs for better readability.
+                                      Provide a title that reflects the essence of the story.
+                                      Ensure the story spans around 2000 words and delivers an engaging, complete narrative and being written in modern English
+                                      6. Title
+                                      write the title of the story at the beginning of the story, in the next format: the real title of the story
+                  
